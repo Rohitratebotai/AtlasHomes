@@ -66,17 +66,17 @@ const HomePage_Locations = () => {
                   <h3 className="text-lg md:text-xl font-semibold text-gray-900 truncate">
                     {property.property_name}
                   </h3>
-                  <span className="ml-2 text-gray-400 text-sm">({property?.property_reviews || 59})</span>
+                  <span className="ml-2 text-gray-400 text-sm">({ 59})</span>
                 </div>
                 <p className="text-gray-500 text-sm ">{property.property_location}</p>
 
                 <div className="flex items-center">
                   <span className="text-yellow-500 font-bold">★</span>
-                  <span className="ml-1 font-medium">{property?.property_rating || 4.9}</span>
+                  <span className="ml-1 font-medium">{ 4.9}</span>
                 </div>
 
                 <p className=" text-gray-900 font-semibold text-lg">
-                  ₹{property?.property_price || 4996} <span className="text-gray-500 font-normal text-sm">for 1 night</span>
+                  ₹{4996} <span className="text-gray-500 font-normal text-sm">for 1 night</span>
                 </p>
               </div>
             </div>

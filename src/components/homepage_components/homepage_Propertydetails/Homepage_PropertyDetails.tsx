@@ -221,7 +221,7 @@ const PropertyDetails = () => {
                             <h2 className="text-xl sm:text-2xl font-semibold mb-4">Where you'll be</h2>
                             <div className="rounded-lg overflow-hidden border">
                                 <iframe
-                                    src={data.property_mapSrc}
+                                    src={data?.property_mapSrc}
                                     className="w-full h-64 sm:h-96"
                                     loading="lazy"
                                     allowFullScreen
